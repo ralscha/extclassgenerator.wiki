@@ -25,7 +25,6 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
     
 
 - Change processor class and add extclassgenerator dependency to the apt-maven-plugin plugin
-
 ```
 	<plugin>
 		<groupId>com.mysema.maven</groupId>
@@ -52,7 +51,7 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 			<dependency>
 				<groupId>ch.rasc</groupId>
                 <artifactId>extclassgenerator</artifactId>
-                <version>1.0.0-SNAPSHOT</version>			  
+                <version>1.0.0</version>			  
 			</dependency>				
 		</dependencies>
 	</plugin>

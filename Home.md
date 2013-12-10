@@ -1,4 +1,4 @@
-##Ext Class Generator
+### Ext Class Generator
 
 - [Changelog](https://github.com/ralscha/extclassgenerator/wiki/Changelog)
 

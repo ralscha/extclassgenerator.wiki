@@ -23,7 +23,14 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
         </options>      
       </configuration>
     </execution>					
-  </executions>			
+  </executions>	
+  <dependencies>
+    <dependency>
+      <groupId>ch.rasc</groupId>
+      <artifactId>extclassgenerator</artifactId>
+      <version>1.0.0</version>			  
+    </dependency>				
+  </dependencies>		
 </plugin>
 ```
 

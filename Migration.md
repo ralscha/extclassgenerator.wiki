@@ -1,5 +1,3 @@
-##Migration
-
 Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 
 - Add annotation dependency to the project

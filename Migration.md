@@ -27,12 +27,13 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 - Change processor class from `<processor>ch.ralscha.extdirectspring.generator.ModelAnnotationProcessor</processor>` to `<processor>ch.rasc.extclassgenerator.ModelAnnotationProcessor</processor>`
 and add generator dependency to the apt-maven-plugin plugin
 ```
-			<dependency>
-				<groupId>ch.rasc</groupId>
-				<artifactId>extclassgenerator</artifactId>
-				<version>1.0.0</version>			  
-			</dependency>
+	<dependency>
+		<groupId>ch.rasc</groupId>
+		<artifactId>extclassgenerator</artifactId>
+		<version>1.0.0</version>			  
+	</dependency>
 ```
+Complete apt-maven-plugin example:
 ```
 	<plugin>
 		<groupId>com.mysema.maven</groupId>

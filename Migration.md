@@ -50,8 +50,8 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 		<dependencies>
 			<dependency>
 				<groupId>ch.rasc</groupId>
-                <artifactId>extclassgenerator</artifactId>
-                <version>1.0.0</version>			  
+				<artifactId>extclassgenerator</artifactId>
+				<version>1.0.0</version>			  
 			</dependency>				
 		</dependencies>
 	</plugin>

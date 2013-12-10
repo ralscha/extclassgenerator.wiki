@@ -1,4 +1,4 @@
-##Ext Class Generator
+### Ext Class Generator
 
 - [Model Generator](https://github.com/ralscha/extclassgenerator/wiki/Home)
 

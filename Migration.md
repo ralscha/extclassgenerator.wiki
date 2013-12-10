@@ -2,7 +2,7 @@
 
 Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 
-- Add dependency with the annotation
+- Add annotation dependency to the project
  
 		<dependency>
 			<groupId>ch.rasc</groupId>
@@ -26,6 +26,7 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 
 - Change processor class and add extclassgenerator dependency to the apt-maven-plugin plugin
 
+```
 	<plugin>
 		<groupId>com.mysema.maven</groupId>
 		<artifactId>apt-maven-plugin</artifactId>
@@ -55,4 +56,4 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 			</dependency>				
 		</dependencies>
 	</plugin>
-			
+```

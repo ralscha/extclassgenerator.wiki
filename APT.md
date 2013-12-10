@@ -8,7 +8,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
 <plugin>
   <groupId>com.mysema.maven</groupId>
   <artifactId>apt-maven-plugin</artifactId>
-  <version>1.0.8</version>
+  <version>1.1.1</version>
   <executions>					
     <execution>
       <id>modelgen</id>

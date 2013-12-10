@@ -24,7 +24,15 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
     `import ch.rasc.extclassgenerator.ModelField;`
     
 
-- Change processor class and add extclassgenerator dependency to the apt-maven-plugin plugin
+- Change processor class from `<processor>ch.ralscha.extdirectspring.generator.ModelAnnotationProcessor</processor>` to `<processor>ch.rasc.extclassgenerator.ModelAnnotationProcessor</processor>`
+and add generator dependency to the apt-maven-plugin plugin
+```
+			<dependency>
+				<groupId>ch.rasc</groupId>
+				<artifactId>extclassgenerator</artifactId>
+				<version>1.0.0</version>			  
+			</dependency>
+```
 ```
 	<plugin>
 		<groupId>com.mysema.maven</groupId>

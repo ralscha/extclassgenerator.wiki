@@ -377,7 +377,7 @@ Java classes
 	    //get/set methods
 	}
 	
-Sencha Touch 2.x model objects
+Sencha Touch 2.x model object
 
     Ext.define("MyApp.Bean",
     {

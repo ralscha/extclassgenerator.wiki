@@ -1,5 +1,4 @@
-
-This project provides a simple generator that inspects java classes and creates the corresponding Javascript code for [Model](http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Model) objects. The generator is able to create code for Ext JS 4.x and Sencha Touch 2.x.
+This project provides a simple generator that inspects java classes and creates the corresponding Javascript Ext [Model](http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Model) objects. The generator is able to create code for Ext JS 4.x and Sencha Touch 2.x.
 
 
 To add the generator to your application create a @Controller class and use ModelGenerator.writeModel to write the Javascript code into the response.

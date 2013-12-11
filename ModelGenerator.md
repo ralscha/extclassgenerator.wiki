@@ -71,15 +71,14 @@ the generator creates this Ext JS code
 
 
 The fields of the class do not have to be annotated with a special annotation if the datatype is one of the supported datatypes according to the table below.
-If a field uses an unsupported datatype (for example: List&lt;Integer&gt; ids) annotate it with a simple @ModelField. This will create a field in the model code with datatype 'auto'.
+If a field uses an unsupported datatype (for example: List&lt;Integer&gt; ids) annotate it with a simple @ModelField. This will create a field in the model code with the datatype 'auto'.
 
 The generator tries to read all public accessible properties. If a field should not be part of the model code annotate it with [@JsonIgnore](http://fasterxml.github.com/jackson-annotations/javadoc/2.0.2/com/fasterxml/jackson/annotation/JsonIgnore.html).
 The annotations [@ModelField](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelField.html) and 
 [@ModelAssociation](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelAssociation.html) have precedence over @JsonIgnore. A field will appear in the model code
 if one of these two annotations is present despite the @JsonIgnore annotation.
 
-As default the generator takes the fully qualified name of the class as the name of the model object and the 
-name of the property as the name of the field.
+As default the generator takes the fully qualified name of the class as the name of the model object and the name of the property as the name of the field.
 
 Datatypes are mapped according to this list if not overwritten with the [@ModelField](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelField.html) annotation (see below)
 
@@ -168,9 +167,9 @@ This call only adds validations that are built into Ext JS and Sencha Touch.
 </table>
 
 
-    ModelGenerator.writeModel(request, response, User.class, OutputFormat.EXTJS4, IncludeValidation.BUILTIN, false);
-This call will all the above and the following additional validations.
-These validations are **not** built in Ext JS and Sencha Touch. You have to add the javascript code for this validations if you want to use them. 
+    ModelGenerator.writeModel(request, response, User.class, OutputFormat.EXTJS4, IncludeValidation.ALL, false);
+This call will add all the above and the following additional validations.
+These validations are **not** built into Ext JS and Sencha Touch. You have to add the javascript code for this validations if you want to use them. 
 Here is an example: https://github.com/ralscha/extdirectspring-demo/blob/master/src/main/webapp/ux-validations.js 
 
 <table>

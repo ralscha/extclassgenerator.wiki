@@ -34,7 +34,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
 </plugin>
 ```
 
-The ModelAnnotationProcessor creates one Javascript file for every Java class that is annotated with *@Model* 
+The ModelAnnotationProcessor creates one Javascript file for every Java class that is annotated with *[@Model](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/Model.html)* 
 in the *outputDirectory*. 
 
 **Example**
@@ -72,7 +72,7 @@ public class Club extends AbstractPersistable {
 
 
 ###Options
-The ModelAnnotationProcessor supports these options
+The ModelAnnotationProcessor supports the following options
 
 <table>
   <tr><th>Option</th><th>Description</th></tr>
@@ -82,15 +82,15 @@ The ModelAnnotationProcessor supports these options
   </tr>  
   <tr>
     <td><code>&lt;debug>false&lt;/debug></code></td>
-    <td>Writes the Javascript on one line.</td>
+    <td>Writes the Javascript minified on one line.</td>
   </tr>
   <tr>
     <td><code>&lt;outputFormat>extjs4&lt;/outputFormat></code></td>
-    <td>Writes the model class in ExtJs4 format. <i>DEFAULT</i></td>
+    <td>Writes the model class in Ext JS 4 format. <i>DEFAULT</i></td>
   </tr>
   <tr>
     <td><code>&lt;outputFormat>touch2&lt;/outputFormat><code></td>
-    <td>Writes the model class in Touch2 format.</td>
+    <td>Writes the model class in Sencha Touch 2 format.</td>
   </tr>
   <tr>
     <td><code>&lt;includeValidation>none&lt;/includeValidation></code></td>
@@ -106,7 +106,7 @@ The ModelAnnotationProcessor supports these options
   </tr>
   <tr>
     <td><code>&lt;createBaseAndSubclass>true&lt;/createBaseAndSubclass></code></td>
-    <td>Creates two files (base and subclass). It does not overwrite the subclass file if it exists.
+    <td>Creates two files (base and subclass). It does not overwrite the subclass file if it already exists.
 Example
 <pre>
 /* ModelBase.js */

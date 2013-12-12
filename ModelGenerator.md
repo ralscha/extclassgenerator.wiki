@@ -1,4 +1,4 @@
-This project provides a simple generator that inspects java classes and creates the corresponding Javascript Ext [Model](http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Model) objects. The generator is able to create code for Ext JS 4.x and Sencha Touch 2.x.
+This project provides a simple generator that inspects java classes and creates the corresponding Javascript Ext [Model](http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Model) objects. The generator is able to create code for Ext JS 4.x and Sencha Touch 2.x.
 
 
 To add the generator to your application create a @Controller class and use ModelGenerator.writeModel to write the Javascript code into the response.
@@ -30,7 +30,7 @@ The ModelGenerator also works in a simple servlet:
 This code writes the generated Javascript on one line. To make debugging easier writeModel supports a fifth parameter (debug). If true the generator writes the code in pretty format: 
 `ModelGenerator.writeModel(request, response, User.class, OutputFormat.EXTJS4, true);`
 
-**Example**
+##Example
 
 Provided with this class
 
@@ -74,13 +74,13 @@ The fields of the class do not have to be annotated with a special annotation if
 If a field uses an unsupported datatype (for example: List&lt;Integer&gt; ids) annotate it with a simple @ModelField. This will create a field in the model code with the datatype 'auto'.
 
 The generator tries to read all public accessible properties. If a field should not be part of the model code annotate it with [@JsonIgnore](http://fasterxml.github.com/jackson-annotations/javadoc/2.0.2/com/fasterxml/jackson/annotation/JsonIgnore.html).
-The annotations [@ModelField](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelField.html) and 
-[@ModelAssociation](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelAssociation.html) have precedence over @JsonIgnore. A field will appear in the model code
+The annotations [@ModelField](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelField.html) and 
+[@ModelAssociation](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelAssociation.html) have precedence over @JsonIgnore. A field will appear in the model code
 if one of these two annotations is present despite the @JsonIgnore annotation.
 
 As default the generator takes the fully qualified name of the class as the name of the model object and the name of the property as the name of the field.
 
-Datatypes are mapped according to this list if not overwritten with the [@ModelField](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelField.html) annotation (see below)
+Datatypes are mapped according to this list if not overwritten with the [@ModelField](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelField.html) annotation (see below)
 
 <table>
 <tr><th>Java</th><th>Ext JS/Sencha Touch</th></tr>
@@ -114,8 +114,8 @@ Datatypes are mapped according to this list if not overwritten with the [@ModelF
 <tr><td>boolean</td><td>boolean</td></tr>
 </table>
 
-**Associations**   
-The generator is able to generate code for associations. To recognize associations the bean in question needs to have the [@ModelAssociation](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelAssociation.html) annotation on the 
+##Associations   
+The generator is able to generate code for associations. To recognize associations the bean in question needs to have the [@ModelAssociation](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelAssociation.html) annotation on the 
 field that forms the association. 
 
 Based on this class definition:
@@ -143,10 +143,10 @@ The generator creates this Ext JS model:
       } ]
     });
  
-Description about the [@ModelAssociation](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelAssociation.html) annotation see below.
+Description about the [@ModelAssociation](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelAssociation.html) annotation see below.
  
 
-**Validation**  
+##Validation  
 The generator is able to add validation configurations. The generator reads the [javax.validation](http://docs.oracle.com/javaee/6/api/javax/validation/constraints/package-summary.html) and 
 [Hibernate validator](http://www.hibernate.org/subprojects/validator.html) annotations and creates corresponding validation configurations. 
 The above call to ModelGenerator.writeModel does not add any validation configurations. The program has to call the method with an an additional parameter that specifies what 
@@ -188,20 +188,20 @@ Here is an example: https://github.com/ralscha/extdirectspring-demo/blob/master/
 
  
  
-Part of the generator are the annotations [@ModelField](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/ModelField.html) and [@Model](http://rasc.ch/eds/apidocs/ch/ralscha/extdirectspring/generator/Model.html). With these two annotations the default behaviour can
+Part of the generator are the annotations [@ModelField](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelField.html) and [@Model](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/Model.html). With these two annotations the default behaviour can
 be overwritten and additional informations can be specified that are written to the model object source code. 
 
-**@Model**
+##@Model
 
 <table>
 <tr><th>Attribute</th><th>Description</th></tr>
-<tr><td>value</td><td>"Classname" of the model. See <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Model">Ext.data.Model</a>. If not present full qualified name of the class is used.</td></tr>
-<tr><td>idProperty</td><td>Name of the id property. See <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Model-cfg-idProperty">Ext.data.Model#idProperty</a>. If not present default value of 'id' is used.</td></tr>
+<tr><td>value</td><td>"Classname" of the model. See <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Model">Ext.data.Model</a>. If not present full qualified name of the class is used.</td></tr>
+<tr><td>idProperty</td><td>Name of the id property. See <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Model-cfg-idProperty">Ext.data.Model#idProperty</a>. If not present default value of 'id' is used.</td></tr>
 <tr><td>paging</td><td>Set this to true if the read method returns an instance of ExtDirectStoreResult. This adds reader: { root: 'records' } to the proxy configuration</td></tr>
-<tr><td>readMethod</td><td>Specifies the read method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>. If only the readMethod is specified generator will write property <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.proxy.Direct-cfg-directFn">directFn</a> instead.</td></tr>
-<tr><td>createMethod</td><td>Specifies the create method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>.</td></tr>
-<tr><td>updateMethod</td><td>Specifies the update method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>.</td></tr>
-<tr><td>destroyMethod</td><td>Specifies the destroy method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>.</td></tr>
+<tr><td>readMethod</td><td>Specifies the read method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>. If only the readMethod is specified generator will write property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.proxy.Direct-cfg-directFn">directFn</a> instead.</td></tr>
+<tr><td>createMethod</td><td>Specifies the create method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>.</td></tr>
+<tr><td>updateMethod</td><td>Specifies the update method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>.</td></tr>
+<tr><td>destroyMethod</td><td>Specifies the destroy method. This is a ExtDirect reference in the form action.methodName. See <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.proxy.Direct-cfg-api">Ext.data.proxy.Direct#api</a>.</td></tr>
 
 <tr><td>messageProperty</td><td>Specifies the messageProperty property in the reader config. See <a href="http://docs.sencha.com/extjs/4.2.2/#!/api/Ext.data.reader.Reader-cfg-messageProperty">Ext.data.reader.Reader#messageProperty</a>.</td></tr>
 
@@ -211,21 +211,21 @@ be overwritten and additional informations can be specified that are written to 
 </table>
 
 
-**@ModelField**
+##@ModelField
 <table>
 <tr><th>Attribute</th><th>Description</th></tr>
-<tr><td>value</td><td>Name of the field. Property <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-name">name</a>. If not present the name of the property is used.</td></tr>
-<tr><td>type</td><td>Type of the field. Property <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-type">type</a>. If not specified the library uses the list above to determine the type.</td></tr>
-<tr><td>defaultValue</td><td>Default value. Property <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-defaultValue">defaultValue</a>.</td></tr>
-<tr><td>dateFormat</td><td>Specifies the format of date. Property <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-dateFormat">dateFormat</a>. For a list of all supported formats see Sencha Doc: <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.Date">Ext.Date</a>. Will be ignored if the field is not a date field.</td></tr>
-<tr><td>useNull</td><td>If true null value is used if the value cannot be parsed. If false default values are used (0 for integer and float, "" for string and false for boolean). Property <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-useNull">useNull</a>.Only used if type of field is int, float, string or boolean.</td></tr>
-<tr><td>mapping</td><td>Typical use for a virtual field to extract field data from the model object. Property '<a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-mapping">mapping</a>' in JS.</td></tr>
-<tr><td>persist</td><td>Prevent the value of this field to be serialized or written with Ext.data.writer.Writer. Typical use for a virtual field. Property '<a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-persist">persist</a>' in JS.</td></tr>
-<tr><td>convert</td><td>Function which coerces string values in raw data into the field's type. Typical use for a virtual field. Property '<a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.Field-cfg-convert">Ext.data.Field.convert</a>' in JS.</td></tr>
+<tr><td>value</td><td>Name of the field. Property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-name">name</a>. If not present the name of the property is used.</td></tr>
+<tr><td>type</td><td>Type of the field. Property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-type">type</a>. If not specified the library uses the list above to determine the type.</td></tr>
+<tr><td>defaultValue</td><td>Default value. Property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-defaultValue">defaultValue</a>.</td></tr>
+<tr><td>dateFormat</td><td>Specifies the format of date. Property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-dateFormat">dateFormat</a>. For a list of all supported formats see Sencha Doc: <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.Date">Ext.Date</a>. Will be ignored if the field is not a date field.</td></tr>
+<tr><td>useNull</td><td>If true null value is used if the value cannot be parsed. If false default values are used (0 for integer and float, "" for string and false for boolean). Property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-useNull">useNull</a>.Only used if type of field is int, float, string or boolean.</td></tr>
+<tr><td>mapping</td><td>Typical use for a virtual field to extract field data from the model object. Property '<a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-mapping">mapping</a>' in JS.</td></tr>
+<tr><td>persist</td><td>Prevent the value of this field to be serialized or written with Ext.data.writer.Writer. Typical use for a virtual field. Property '<a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-persist">persist</a>' in JS.</td></tr>
+<tr><td>convert</td><td>Function which coerces string values in raw data into the field's type. Typical use for a virtual field. Property '<a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-convert">Ext.data.Field.convert</a>' in JS.</td></tr>
 </table>
 
 
-**@ModelAssociation**
+##@ModelAssociation
 <table>
 <tr><th>Attribute</th><th>Valid for</th><th>Description</th></tr>
 <tr>
@@ -234,7 +234,7 @@ be overwritten and additional informations can be specified that are written to 
   <td>
     Describes the type of the association. ModelAssociationType.HAS_MANY, ModelAssociationType.BELONGS_TO or ModelAssociationType.HAS_ONE.
     <br/>
-    Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.HasMany-cfg-type">type</a> config property.
+    Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.HasMany-cfg-type">type</a> config property.
   </td>
 </tr>
 <tr>
@@ -244,7 +244,7 @@ be overwritten and additional informations can be specified that are written to 
     The class of the model that this object is being associated with.
     If not specified the full qualified class name is used.
     <br/>
-    Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.Association-cfg-model">model</a> config property. 
+    Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.Association-cfg-model">model</a> config property. 
   </td>
 </tr>
 <tr>
@@ -253,7 +253,7 @@ be overwritten and additional informations can be specified that are written to 
   <td>
     True to automatically load the related store from a remote source when instantiated. Defaults to false.
 	<br/>
-	Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.HasMany-cfg-autoLoad">autoLoad</a> config property.    
+	Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.HasMany-cfg-autoLoad">autoLoad</a> config property.    
   </td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@ be overwritten and additional informations can be specified that are written to 
     The name of the foreign key on the associated model that links it to the 
     owner model. If missing the lowercased name of the owner class plus "_id" is used.
     <br/>
-	Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.HasMany-cfg-foreignKey">foreignKey</a> config property.    
+	Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.HasMany-cfg-foreignKey">foreignKey</a> config property.    
   </td>
 </tr>
 <tr>
@@ -273,7 +273,7 @@ be overwritten and additional informations can be specified that are written to 
 	 The name of the function to create on the owner model to retrieve the
 	 child store. If not specified, the name of the field is used.
 	 <br/>  
-	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.HasMany-cfg-name">name</a> config property.	 
+	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.HasMany-cfg-name">name</a> config property.	 
   </td>  
 </tr>
 <tr>
@@ -283,7 +283,7 @@ be overwritten and additional informations can be specified that are written to 
 	 The name of the primary key on the associated model. Default is "id".
 	 If the associated model is annotated with @Model(idProperty="..") this value is used.
 	 <br/>
-	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.Association-cfg-primaryKey">primaryKey</a> config property.	 
+	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.Association-cfg-primaryKey">primaryKey</a> config property.	 
   </td>
 </tr>
 <tr>
@@ -293,7 +293,7 @@ be overwritten and additional informations can be specified that are written to 
 	 The name of the setter function that will be added to the local model's
 	 prototype. Defaults to 'set' + name of the field, e.g. setCategory.
 	 <br/>
-	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.BelongsTo-cfg-setterName">setterName</a> config property.  
+	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.BelongsTo-cfg-setterName">setterName</a> config property.  
   </td>
 </tr>
 <tr>
@@ -303,14 +303,14 @@ be overwritten and additional informations can be specified that are written to 
 	 The name of the getter function that will be added to the local model's
 	 prototype. Defaults to 'get' + name of the field, e.g. getCategory.
 	 <br/>
-	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-1/#!/api/Ext.data.association.BelongsTo-cfg-getterName">getterName</a> config property.  
+	 Corresponds to the <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.association.BelongsTo-cfg-getterName">getterName</a> config property.  
   </td>
 </tr>
 
 </table>
 
 
-**Example**
+##Example
 
 Java classes
 

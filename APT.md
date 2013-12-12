@@ -1,7 +1,7 @@
 This library contains an [APT Processor](http://docs.oracle.com/javase/7/docs/technotes/guides/apt/) 
 that is build upon the [ModelGenerator](ModelGenerator). This processor creates Javascript model files during compile time.
 
-In a Maven project add the following configuration into the pom.xml. The [apt-maven-plugin](https://github.com/mysema/maven-apt-plugin) runs by default during the generate-resources phase. 
+In a Maven project add the following configuration into the pom.xml. The [apt-maven-plugin](https://github.com/mysema/apt-maven-plugin) runs by default during the generate-resources phase. 
 Calling maven with `mvn generate-resources` on the command line will trigger this phase and creates the source code files if not already created.
 
 ```

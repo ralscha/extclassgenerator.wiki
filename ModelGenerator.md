@@ -73,7 +73,7 @@ the generator creates this Ext JS code
 The fields of the class do not have to be annotated with a special annotation if the datatype is one of the supported datatypes according to the table below.
 If a field uses an unsupported datatype (for example: List&lt;Integer&gt; ids) annotate it with a simple @ModelField. This will create a field in the model code with the datatype 'auto'.
 
-The generator tries to read all public accessible properties. If a field should not be part of the model code annotate it with [@JsonIgnore](http://fasterxml.github.com/jackson-annotations/javadoc/2.0.2/com/fasterxml/jackson/annotation/JsonIgnore.html).
+The generator tries to read all public accessible properties. If a field should not be part of the model code annotate it with [@JsonIgnore](http://fasterxml.github.io/jackson-annotations/javadoc/2.0.2/com/fasterxml/jackson/annotation/JsonIgnore.html).
 The annotations [@ModelField](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelField.html) and 
 [@ModelAssociation](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelAssociation.html) have precedence over @JsonIgnore. A field will appear in the model code
 if one of these two annotations is present despite the @JsonIgnore annotation.
@@ -148,7 +148,7 @@ Description about the [@ModelAssociation](http://rasc.ch/extclassgenerator-annot
 
 ##Validation  
 The generator is able to add validation configurations. The generator reads the [javax.validation](http://docs.oracle.com/javaee/6/api/javax/validation/constraints/package-summary.html) and 
-[Hibernate validator](http://www.hibernate.org/subprojects/validator.html) annotations and creates corresponding validation configurations. 
+[Hibernate validator](http://hibernate.org/validator/) annotations and creates corresponding validation configurations. 
 The above call to ModelGenerator.writeModel does not add any validation configurations. The program has to call the method with an an additional parameter that specifies what 
 validations should be generated (IncludeValidation.BUILTIN or IncludeValidation.ALL).
 

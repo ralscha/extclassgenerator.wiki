@@ -28,7 +28,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
     <dependency>
       <groupId>ch.rasc</groupId>
       <artifactId>extclassgenerator</artifactId>
-      <version>1.0.0</version>			  
+      <version>1.0.1</version>			  
     </dependency>				
   </dependencies>		
 </plugin>

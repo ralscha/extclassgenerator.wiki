@@ -1,8 +1,8 @@
 ## 1.0.3-SNAPSHOT (Scheduled: tbd)
-_no changes_
-
+  - Add new validation @ModelValidation 
+  
 ## 1.0.2 (March 23, 2014)
-  - Support for @ModelAssociation and @ModelField annotations on type
+  - Support for @ModelAssociation and @ModelField annotations on type (class)
 
 ## 1.0.1 (February 24, 2014)
   - [Issue 1](https://github.com/ralscha/extclassgenerator/issues/1): Create model classes from interfaces 

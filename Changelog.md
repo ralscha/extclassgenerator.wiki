@@ -1,5 +1,7 @@
-## 1.0.3-SNAPSHOT (Scheduled: tbd)
-  - Add new validation @ModelValidation 
+## 1.0.4-SNAPSHOT (Scheduled: tbd)
+
+## 1.0.3 (May 31, 2014)
+  - Add new annotation @ModelValidation 
   
 ## 1.0.2 (March 23, 2014)
   - Support for @ModelAssociation and @ModelField annotations on type (class)

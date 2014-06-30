@@ -1,5 +1,14 @@
-## 1.0.4-SNAPSHOT (Scheduled: tbd)
+## 1.0.5-SNAPSHOT (Scheduled: tbd)
+  - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add requires for Ext.data.proxy.Direct when model contains a proxy config
 
+## 1.0.4 (June 28, 2014)
+  - [Issue 6](https://github.com/ralscha/extclassgenerator/issues/6): Support for new validator syntax introduced with Ext JS 5
+  - [Issue 7](https://github.com/ralscha/extclassgenerator/issues/7): Add support for _critical_ (new field config option introduced with extjs5)
+  - [Issue 8](https://github.com/ralscha/extclassgenerator/issues/8): Add support for new field config option _calculate_
+  - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add attribute _writeAllFields_
+  - [Issue 10](https://github.com/ralscha/extclassgenerator/issues/10): Add support for _versionProperty_ config option
+  - [Issue 11](https://github.com/ralscha/extclassgenerator/issues/11): Add requires for validators (Ext JS 5)
+  
 ## 1.0.3 (May 31, 2014)
   - Add new annotation @ModelValidation 
   

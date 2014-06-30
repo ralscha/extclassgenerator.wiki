@@ -1,4 +1,4 @@
-## 1.0.5-SNAPSHOT (Scheduled: tbd)
+## 1.0.5-SNAPSHOT (Scheduled: July 31, 2014)
   - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add requires for Ext.data.proxy.Direct when model contains a proxy config
 
 ## 1.0.4 (June 28, 2014)

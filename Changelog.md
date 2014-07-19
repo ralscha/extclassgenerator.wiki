@@ -1,5 +1,34 @@
-## 1.0.5-SNAPSHOT (Scheduled: July 31, 2014)
-  - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add requires for Ext.data.proxy.Direct when model contains a proxy config
+## 1.0.6-SNAPSHOT (Scheduled: tbd)
+
+## 1.0.5 (July 19, 2014)
+  - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add requires for Ext.data.proxy.Direct if model contains a proxy config
+
+  - [Issue 12](https://github.com/ralscha/extclassgenerator/issues/12): Added _clientIdProperty_ property to @Model
+
+  - [Issue 13](https://github.com/ralscha/extclassgenerator/issues/13): Added _depends_ property to @ModelField
+
+  - [Issue 14](https://github.com/ralscha/extclassgenerator/issues/14): Added _identifier_ property to @Model
+
+  - [Issue 15](https://github.com/ralscha/extclassgenerator/issues/15): New annotations for idProperty (@ModelId), versionProperty (@ModelVersion) and clientIdProperty (@ModelClientId)
+
+  - [Issue 16](https://github.com/ralscha/extclassgenerator/issues/16): Added _reference_ property to @ModelField
+
+  - [Issue 17](https://github.com/ralscha/extclassgenerator/issues/17): Added _extend_ property to @Model
+  
+  - [Issue 18](https://github.com/ralscha/extclassgenerator/issues/18): Added _allowNull_ property to @ModelField. Same behaviour as _useNull_. 
+  
+  - [Issue 19](https://github.com/ralscha/extclassgenerator/issues/19): Support a way to set the model field type to 'auto' even it's a known type
+  
+  - [Issue 20](https://github.com/ralscha/extclassgenerator/issues/20): Added _unique_  property to @ModelField
+  
+  - [Issue 21](https://github.com/ralscha/extclassgenerator/issues/21): Added _allowBlank_  property to @ModelField
+  
+  - [Issue 22](https://github.com/ralscha/extclassgenerator/issues/22): Write _integer_ instead of int and _number_ instead of float for the Ext JS 5 output
+  
+  - [Issue 23](https://github.com/ralscha/extclassgenerator/issues/23): Write _autodetectTypes_ property to @Model
+  
+  - Added _reader_ to @Model
+  
 
 ## 1.0.4 (June 28, 2014)
   - [Issue 6](https://github.com/ralscha/extclassgenerator/issues/6): Support for new validator syntax introduced with Ext JS 5

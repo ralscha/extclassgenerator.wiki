@@ -1,4 +1,11 @@
-## 1.0.6-SNAPSHOT (Scheduled: tbd)
+## 1.0.7-SNAPSHOT (Scheduled: tbd)
+
+
+## 1.0.6 (August 5, 2015)
+  - Add option for configuring the line ending that is used for writing the model files (CRLF, LF or SYSTEM)
+  
+  
+  
  
 ## 1.0.5 (July 19, 2014)
   - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add requires for Ext.data.proxy.Direct if model contains a proxy config

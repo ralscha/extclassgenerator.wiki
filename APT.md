@@ -28,7 +28,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
     <dependency>
       <groupId>ch.rasc</groupId>
       <artifactId>extclassgenerator</artifactId>
-      <version>1.0.5</version>			  
+      <version>1.0.6</version>			  
     </dependency>				
   </dependencies>		
 </plugin>
@@ -139,5 +139,17 @@ proxy : {
   }
 </pre>
 </td>
+  </tr>
+  <tr>
+    <td><code>&lt;lineEnding>CRLF&lt;/lineEnding></code></td>
+    <td>Uses \r\n as line ending (Windows style)</td>
+  </tr>  
+  <tr>
+    <td><code>&lt;lineEnding>LF&lt;/lineEnding></code></td>
+    <td>Uses \n as line ending (Linux style)</td>
+  </tr>
+  <tr>
+    <td><code>&lt;lineEnding>SYSTEM&lt;/lineEnding></code></td>
+    <td>Uses the system default \r\n on Windows and \n on Linux (default setting)</td>
   </tr>
 </table>

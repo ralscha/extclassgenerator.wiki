@@ -1,11 +1,18 @@
-## 1.0.7-SNAPSHOT (Scheduled: tbd)
+## 1.0.8-SNAPSHOT (tbd)
+__no changes yet_
+
+
+## 1.0.7 (August 20, 2015)
+  - [Issue 28](https://github.com/ralscha/extclassgenerator/issues/28): Added support for @ModelField annotation on methods 
+
+  - [Issue 24](https://github.com/ralscha/extclassgenerator/issues/24): Add range validator when output format is Ext JS 5 and validation is set to built-in.
+Range validation is built-in Ext JS 5.  
 
 
 ## 1.0.6 (August 5, 2015)
   - Add option for configuring the line ending that is used for writing the model files (CRLF, LF or SYSTEM)
-  
-  
-  
+
+    
  
 ## 1.0.5 (July 19, 2014)
   - [Issue 9](https://github.com/ralscha/extclassgenerator/issues/9): Add requires for Ext.data.proxy.Direct if model contains a proxy config

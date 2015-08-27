@@ -5,7 +5,7 @@ Migration from ExtDirectSpring 1.3.x to Ext Class Generator 1.0.x
 		<dependency>
 			<groupId>ch.rasc</groupId>
             <artifactId>extclassgenerator-annotations</artifactId>
-            <version>1.0.7</version>		  
+            <version>1.0.8</version>		  
 		</dependency>
 		
 		
@@ -28,7 +28,7 @@ and add generator dependency to the apt-maven-plugin plugin
 	<dependency>
 		<groupId>ch.rasc</groupId>
 		<artifactId>extclassgenerator</artifactId>
-		<version>1.0.7</version>			  
+		<version>1.0.8</version>			  
 	</dependency>
 ```
 Complete apt-maven-plugin example:
@@ -58,7 +58,7 @@ Complete apt-maven-plugin example:
 			<dependency>
 				<groupId>ch.rasc</groupId>
 				<artifactId>extclassgenerator</artifactId>
-				<version>1.0.7</version>			  
+				<version>1.0.8</version>			  
 			</dependency>				
 		</dependencies>
 	</plugin>

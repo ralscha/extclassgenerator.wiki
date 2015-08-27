@@ -1,6 +1,33 @@
-## 1.0.8-SNAPSHOT (tbd)
+## 1.0.9-SNAPSHOT (tbd)
 __no changes yet_
 
+
+## 1.0.8 (August 27, 2015)
+  - [Issue 29](https://github.com/ralscha/extclassgenerator/issues/29): Sort model properties picked up from methods annotations
+  
+  - Support for [allDataOptions](https://docs.sencha.com/extjs/6.0/6.0.0-classic/#!/api/Ext.data.writer.Writer-cfg-allDataOptions) and [partialDataOptions](https://docs.sencha.com/extjs/6.0/6.0.0-classic/#!/api/Ext.data.writer.Writer-cfg-partialDataOptions) (introduced with Ext JS 5) 
+```  
+  Ext.define('User', {
+    extend: 'Ext.data.Model',
+    fields: [...],
+    proxy: {
+        type: 'direct',
+        directFn: 'read',
+        writer: {
+            type: 'json',
+            allDataOptions: {
+                persist: true,
+                associated: true
+            },
+            partialDataOptions: {
+                changes: false, 
+                critical: true,
+                associated: true
+            }
+        }
+    }
+});
+```  
 
 ## 1.0.7 (August 20, 2015)
   - [Issue 28](https://github.com/ralscha/extclassgenerator/issues/28): Added support for @ModelField annotation on methods 

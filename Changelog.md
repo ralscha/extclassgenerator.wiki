@@ -1,5 +1,9 @@
-## 1.0.9-SNAPSHOT (tbd)
+## 1.0.10-SNAPSHOT (tbd)
 __no changes yet_
+
+
+## 1.0.9 (March 19, 2016)
+  - Let name pass through in hasOne
 
 
 ## 1.0.8 (August 27, 2015)

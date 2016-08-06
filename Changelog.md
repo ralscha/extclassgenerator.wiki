@@ -1,5 +1,9 @@
-## 1.0.10-SNAPSHOT (tbd)
+## 1.0.11-SNAPSHOT (tbd)
 __no changes yet_
+
+
+## 1.0.10 (August 6, 2016)
+  - Add support for [hasMany](http://docs.sencha.com/extjs/6.0.2-classic/Ext.data.Model.html#cfg-hasMany) 
 
 
 ## 1.0.9 (March 19, 2016)

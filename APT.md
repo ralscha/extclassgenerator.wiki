@@ -37,7 +37,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
 The ModelAnnotationProcessor creates one Javascript file for every Java class that is annotated with *[@Model](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/Model.html)* 
 in the *outputDirectory*. 
 
-##Example
+## Example
 
 When the @Model annotation does not contain a value attribute the processor creates the Javascript file directly in the *outputDirectory* and
 uses the class name as file name. *src/main/webapp/app/Club.js*
@@ -71,7 +71,7 @@ public class Club extends AbstractPersistable {
 ```
 
 
-##Options
+## Options
 The ModelAnnotationProcessor supports the following options
 
 <table>

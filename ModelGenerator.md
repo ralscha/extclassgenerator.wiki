@@ -30,7 +30,7 @@ The ModelGenerator also works in a simple servlet:
 This code writes the generated Javascript on one line. To make debugging easier writeModel supports a fifth parameter (debug). If true the generator writes the code in pretty format: 
 `ModelGenerator.writeModel(request, response, User.class, OutputFormat.EXTJS4, true);`
 
-##Example
+## Example
 
 Provided with this class
 
@@ -114,7 +114,7 @@ Datatypes are mapped according to this list if not overwritten with the [@ModelF
 <tr><td>boolean</td><td>boolean</td></tr>
 </table>
 
-##Associations   
+## Associations   
 The generator is able to generate code for associations. To recognize associations the bean in question needs to have the [@ModelAssociation](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelAssociation.html) annotation on the 
 field that forms the association. 
 
@@ -146,7 +146,7 @@ The generator creates this Ext JS model:
 Description about the [@ModelAssociation](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelAssociation.html) annotation see below.
  
 
-##Validation  
+## Validation  
 The generator is able to add validation configurations. The generator reads the [javax.validation](http://docs.oracle.com/javaee/6/api/javax/validation/constraints/package-summary.html) and 
 [Hibernate validator](http://hibernate.org/validator/) annotations and creates corresponding validation configurations. 
 The above call to ModelGenerator.writeModel does not add any validation configurations. The program has to call the method with an an additional parameter that specifies what 
@@ -191,7 +191,7 @@ Here is an example: https://github.com/ralscha/extdirectspring-demo/blob/master/
 Part of the generator are the annotations [@ModelField](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/ModelField.html) and [@Model](http://rasc.ch/extclassgenerator-annotations/apidocs/ch/rasc/extclassgenerator/Model.html). With these two annotations the default behaviour can
 be overwritten and additional informations can be specified that are written to the model object source code. 
 
-##@Model
+## @Model
 
 <table>
 <tr><th>Attribute</th><th>Description</th></tr>
@@ -211,7 +211,7 @@ be overwritten and additional informations can be specified that are written to 
 </table>
 
 
-##@ModelField
+## @ModelField
 <table>
 <tr><th>Attribute</th><th>Description</th></tr>
 <tr><td>value</td><td>Name of the field. Property <a href="http://docs.sencha.com/ext-js/4-2/#!/api/Ext.data.Field-cfg-name">name</a>. If not present the name of the property is used.</td></tr>
@@ -225,7 +225,7 @@ be overwritten and additional informations can be specified that are written to 
 </table>
 
 
-##@ModelAssociation
+## @ModelAssociation
 <table>
 <tr><th>Attribute</th><th>Valid for</th><th>Description</th></tr>
 <tr>
@@ -310,7 +310,7 @@ be overwritten and additional informations can be specified that are written to 
 </table>
 
 
-##Example
+## Example
 
 Java classes
 

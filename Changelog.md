@@ -1,5 +1,5 @@
-## 1.0.11-SNAPSHOT (tbd)
-__no changes yet_
+## 2.0.0  (March 21, 2018)
+  - Upgrade to Spring 5 and Java 8
 
 
 ## 1.0.10 (August 6, 2016)

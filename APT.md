@@ -8,7 +8,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
 <plugin>
   <groupId>com.mysema.maven</groupId>
   <artifactId>apt-maven-plugin</artifactId>
-  <version>1.1.1</version>
+  <version>1.1.2</version>
   <executions>					
     <execution>
       <id>modelgen</id>
@@ -28,7 +28,7 @@ Calling maven with `mvn generate-resources` on the command line will trigger thi
     <dependency>
       <groupId>ch.rasc</groupId>
       <artifactId>extclassgenerator</artifactId>
-      <version>1.0.10</version>			  
+      <version>2.0.0</version>
     </dependency>				
   </dependencies>		
 </plugin>

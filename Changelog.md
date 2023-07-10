@@ -1,6 +1,8 @@
+## 3.0.0  (July ???, 2023)
+  - Upgrade to Spring 6 and Java 17
+
 ## 2.0.0  (March 21, 2018)
   - Upgrade to Spring 5 and Java 8
-
 
 ## 1.0.10 (August 6, 2016)
   - Add support for [hasMany](http://docs.sencha.com/extjs/6.0.2-classic/Ext.data.Model.html#cfg-hasMany) 

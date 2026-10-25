@@ -170,7 +170,7 @@ This call only adds validations that are built into Ext JS and Sencha Touch.
     ModelGenerator.writeModel(request, response, User.class, OutputFormat.EXTJS4, IncludeValidation.ALL, false);
 This call will add all the above and the following additional validations.
 These validations are **not** built into Ext JS and Sencha Touch. You have to add the javascript code for this validations if you want to use them. 
-Here is an example: https://github.com/ralscha/extdirectspring-demo/blob/master/src/main/webapp/ux-validations.js 
+Here is an example: https://github.com/ralscha/extdirectspring-demo/blob/main/src/main/webapp/ux-validations.js 
 
 <table>
 <tr><th>Java</th><th>Ext JS/Sencha Touch Code</th></tr>
